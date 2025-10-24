@@ -1,0 +1,15 @@
+
+* {
+  font-family: "Montserrat", sans-serif, roboto;
+}
+h1 {
+    color: #3871a7;
+}
+
+.subtitulo{
+    color: #39393c;
+}
+.container {
+    background-color: rgb(125, 214, 234);
+    display: flex;
+}
